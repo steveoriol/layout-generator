@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+/* Custom styles for the layout generator */
+.code-block {
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.preview-container {
+  resize: horizontal;
+  overflow: auto;
+  min-width: 200px;
+}
+
+/* Syntax highlighting colors */
+.token-tag { color: #e06c75; }
+.token-attr { color: #d19a66; }
+.token-string { color: #98c379; }
+.token-class { color: #61afef; }
+
+/* Container Query Support - Native CSS */
+.cq-container {
+  container-type: inline-size;
+}
+
+.cq-container-card {
+  container-type: inline-size;
+  container-name: card;
+}
+
+/* Container Query Grid Classes */
+.cq-grid-1 { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); }
+.cq-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cq-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cq-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.cq-grid-5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.cq-grid-6 { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+
+/* Container Query Responsive - @md (448px) */
+@container (min-width: 448px) {
+  .cq-md\:grid-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+  .cq-md\:grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cq-md\:grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cq-md\:grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cq-md\:grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .cq-md\:grid-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .cq-md\:flex-row { flex-direction: row; }
+  .cq-md\:w-64 { width: 16rem; }
+  .cq-md\:columns-2 { columns: 2; }
+}
+
+/* Container Query Responsive - @lg (512px) */
+@container (min-width: 512px) {
+  .cq-lg\:grid-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+  .cq-lg\:grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cq-lg\:grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cq-lg\:grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cq-lg\:grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .cq-lg\:grid-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .cq-lg\:col-span-2 { grid-column: span 2 / span 2; }
+  .cq-lg\:col-span-3 { grid-column: span 3 / span 3; }
+  .cq-lg\:columns-3 { columns: 3; }
+  .cq-lg\:grid-cols-\[200px_1fr_200px\] { grid-template-columns: 200px 1fr 200px; }
+}
+
+/* Container Query Responsive - @xl (576px) */
+@container (min-width: 576px) {
+  .cq-xl\:flex-row { flex-direction: row; }
+  .cq-xl\:w-1\/3 { width: 33.333333%; }
+  .cq-xl\:w-2\/3 { width: 66.666667%; }
+}
+
+/* Container Query Responsive - @xs (320px) */
+@container (min-width: 320px) {
+  .cq-xs\:grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Container Query Responsive - @sm (384px) */
+@container (min-width: 384px) {
+  .cq-sm\:grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cq-sm\:grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cq-sm\:columns-2 { columns: 2; }
+}
+
+/* Container Query Responsive - @2xl (672px) */
+@container (min-width: 672px) {
+  .cq-2xl\:grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cq-2xl\:grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+/* Container Query Responsive - @xl (576px) */
+@container (min-width: 576px) {
+  .cq-xl\:flex-row { flex-direction: row; }
+  .cq-xl\:w-1\/3 { width: 33.333333%; }
+  .cq-xl\:w-2\/3 { width: 66.666667%; }
+}
+
+/* Additional container query utilities */
+@container (min-width: 320px) {
+  .cq-xs\:grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cq-xs\:grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@container (min-width: 384px) {
+  .cq-sm\:grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cq-sm\:grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+@container (min-width: 448px) {
+  .cq-md\:grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+@container (min-width: 512px) {
+  .cq-lg\:grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cq-lg\:grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .cq-lg\:col-span-2 { grid-column: span 2 / span 2; }
+}
